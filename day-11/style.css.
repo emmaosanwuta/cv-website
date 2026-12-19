@@ -1,0 +1,17 @@
+body {
+  color: darkblue;
+  font-family: Georgia, serif;
+  border: 5px solid black;
+}
+
+h1 { color: blue; }
+.heading { color: green; }
+#title { color: red; }
+
+/* Specificity scores
+   Inline style = 1,0,0,0
+   #title       = 0,1,0,0
+   .heading     = 0,0,1,0
+   .box h1      = 0,0,1,1
+   h1           = 0,0,0,1
+*/
